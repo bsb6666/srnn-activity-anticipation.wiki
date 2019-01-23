@@ -2,9 +2,13 @@ Welcome to the srnn-activity-anticipation wiki!
 # srnn-activity-anticipation
 # Overview
 Summary
-Dependencies
+
+* Dependencies
+
 Quickstart
+
 Video
+
 FAQ
 # Summary
 This is the package for human activities anticipation with S-RNN(Structural-Recurrent Neural Networks).It is a generic and principled approach for combining high-level spatio-temporal graphs with sequence modeling success of RNNs. With more information, please see https://arxiv.org/pdf/1511.05298.pdf
